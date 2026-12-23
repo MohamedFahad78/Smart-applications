@@ -75,13 +75,14 @@ To configure an MQTT broker and establish communication between an ESP32 and Nod
 - Configured the output topic as `lab/esp32/led/cmd`.
 - Implemented an MQTT callback in ESP32 to process commands and control the LED.
 
-## Expected Output
-1. ESP32 successfully connects to the Wi-Fi network.
-2. ESP32 establishes an MQTT connection with the broker.
-3. Potentiometer readings are published every five seconds.
-4. Node-RED receives and displays the analog values.
-5. Sending `ON` from Node-RED switches the LED ON.
-6. Sending `OFF` from Node-RED switches the LED OFF.
+## Output
+<img width="1920" height="981" alt="e12 a" src="https://github.com/user-attachments/assets/9369a0ec-e222-4a81-a6af-7bf9fe059b54" />
+<img width="1920" height="976" alt="e12b" src="https://github.com/user-attachments/assets/7af3fbb3-f056-4742-9940-08ee5963f889" />
+<img width="1920" height="977" alt="e12d" src="https://github.com/user-attachments/assets/5b2a7474-83fd-4839-bd01-05d27b42bfd4" />
+<img width="1917" height="973" alt="e12c" src="https://github.com/user-attachments/assets/f78aaed4-e307-48f0-9518-7387ad003e60" />
+<img width="1920" height="977" alt="e12e" src="https://github.com/user-attachments/assets/923c6f1a-1215-4140-aa12-6bd11ae503a5" />
+
+
 
 ## Result
 Successfully established MQTT communication between ESP32 and Node-RED using the HiveMQ public broker. Demonstrated real-time analog sensor data publishing, subscription and remote LED control through MQTT.
