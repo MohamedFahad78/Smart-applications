@@ -1,4 +1,4 @@
-# Smart-water-treatment-monitoring-prototype
+# EXPERIMENT 9 - Smart water treatment monitoring prototype
 
 ## Aim 
 
